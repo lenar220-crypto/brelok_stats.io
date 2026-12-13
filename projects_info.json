@@ -1,19 +1,19 @@
 {
-  "done": {},
-  "wip": {
+  "done": {
     "demon.txt against all": {
       "info": "эпичный бой ",
       "date": "17.11.2026",
       "icon_name": "blog.jpg"
     }
   },
-  "future": {
+  "wip": {
     "Tuny friends": {
       "info": "зайчик но в 3д и с немного другой историей",
       "date": "??.??.2027",
       "icon_name": "home.jpg"
     }
   },
+  "future": {},
   "frozen": {
     "the Next Room": {
       "info": "дорс но другой",
